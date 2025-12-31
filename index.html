@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Crown Palace | Stylish Stay in F-7 Markaz, Islamabad</title>
+    <meta name="description" content="Stay at Hotel Crown Palace in F-7 Markaz, Islamabad. Rated 4.4/5. Luxury rooms, free Wi-Fi, pool, and secure parking. Ideal for business and leisure. Book now!">
+    <meta name="keywords" content="Hotel Crown Palace, Hotel in F7 Markaz, Islamabad Hotels, Luxury Hotel Islamabad, Guest House F7">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#2C3E50',  /* Charcoal */
+                            light: '#F9F9F7', /* Warm Cream */
+                            gold: '#C5A059',  /* Premium Gold */
+                            green: '#1E4D2B', /* Deep Green */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Schema Markup for Local SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Hotel Crown Palace",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3",
+      "telephone": "+923205261358",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "13-P Empire Center, Jinnah Super Market, Markaz, F-7",
+        "addressLocality": "Islamabad",
+        "postalCode": "44210",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.72148,
+        "longitude": 73.05536
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.4",
+        "reviewCount": "65"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        /* Custom Styles */
+        .hero-overlay {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7));
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #E6C88B 100%);
+        }
+        .date-input {
+            color-scheme: light;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 bg-brand-light antialiased">
+
+    <!-- Top Bar (Contact Info) -->
+    <div class="bg-brand-dark text-white text-xs py-2 hidden md:block">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <span><i class="fas fa-map-marker-alt text-brand-gold mr-1"></i> F-7 Markaz, Islamabad</span>
+                <span><i class="fas fa-phone text-brand-gold mr-1"></i> +92 320 5261358</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <a href="#" class="hover:text-brand-gold transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-brand-gold transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-brand-gold transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-2xl font-bold text-brand-dark tracking-wide">CROWN PALACE</span>
+                <span class="text-[10px] tracking-[0.2em] text-brand-gold uppercase text-center">Hotel & Suites</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-sm font-semibold hover:text-brand-gold transition">HOME</a>
+                <a href="#rooms" class="text-sm font-semibold hover:text-brand-gold transition">ROOMS</a>
+                <a href="#amenities" class="text-sm font-semibold hover:text-brand-gold transition">AMENITIES</a>
+                <a href="#location" class="text-sm font-semibold hover:text-brand-gold transition">LOCATION</a>
+                <a href="#contact" class="text-sm font-semibold hover:text-brand-gold transition">CONTACT</a>
+                <a href="tel:+923205261358" class="bg-brand-dark text-white px-5 py-2 rounded text-sm font-semibold hover:bg-brand-gold hover:text-brand-dark transition duration-300">
+                    CALL NOW
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-brand-dark text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="#home" class="block py-3 px-4 text-sm font-semibold border-b hover:bg-gray-50">HOME</a>
+            <a href="#rooms" class="block py-3 px-4 text-sm font-semibold border-b hover:bg-gray-50">ROOMS</a>
+            <a href="#amenities" class="block py-3 px-4 text-sm font-semibold border-b hover:bg-gray-50">AMENITIES</a>
+            <a href="#location" class="block py-3 px-4 text-sm font-semibold border-b hover:bg-gray-50">LOCATION</a>
+            <a href="tel:+923205261358" class="block py-3 px-4 text-sm font-semibold text-brand-gold">CALL: +92 320 5261358</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative h-[85vh] flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto mt-[-50px]">
+            <div class="inline-block bg-brand-gold text-brand-dark px-3 py-1 text-xs font-bold rounded mb-4 tracking-wider">
+                RATED 4.4/5 <span class="text-white ml-1">★</span> (65 REVIEWS)
+            </div>
+            <h1 class="font-serif text-4xl md:text-6xl font-bold mb-4 leading-tight">Stylish Comfort in the Heart of Islamabad</h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                Located in the coveted F-7 Markaz. Experience modern luxury, secure parking, and premium hospitality tailored for business and leisure.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking-bar" class="gold-gradient text-brand-dark px-8 py-3 rounded text-lg font-bold shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                    Check Availability
+                </a>
+                <a href="tel:+923205261358" class="bg-white/20 backdrop-blur-sm border-2 border-white text-white px-8 py-3 rounded text-lg font-bold hover:bg-white hover:text-brand-dark transition">
+                    Call: +92 320 5261358
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Booking Bar -->
+    <section id="booking-bar" class="relative z-20 -mt-12 container mx-auto px-4">
+        <div class="bg-white rounded-lg shadow-2xl p-6 md:p-8">
+            <form onsubmit="event.preventDefault(); alert('Redirecting to booking engine...');" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Check In</label>
+                    <input type="date" class="w-full border-gray-300 border p-2 rounded focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none text-gray-700 date-input">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Check Out</label>
+                    <input type="date" class="w-full border-gray-300 border p-2 rounded focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none text-gray-700 date-input">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Guests</label>
+                    <select class="w-full border-gray-300 border p-2 rounded focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none text-gray-700 bg-white">
+                        <option>1 Adult</option>
+                        <option selected>2 Adults</option>
+                        <option>2 Adults, 1 Child</option>
+                        <option>Family (4+)</option>
+                    </select>
+                </div>
+                <button type="submit" class="bg-brand-dark text-white h-[42px] rounded font-bold hover:bg-brand-green transition shadow-lg w-full">
+                    CHECK RATES
+                </button>
+            </form>
+            
+            <!-- Price Comparison -->
+            <div class="mt-6 border-t pt-4 flex flex-col md:flex-row items-center justify-between text-sm">
+                <span class="font-bold text-gray-500 mb-2 md:mb-0">COMPARE ONLINE:</span>
+                <div class="flex gap-4">
+                    <div class="flex items-center text-green-600 bg-green-50 px-3 py-1 rounded border border-green-100">
+                        <span class="font-bold mr-2">Booking.com</span>
+                        <span>PKR 5,072</span>
+                    </div>
+                    <div class="flex items-center text-blue-600 bg-blue-50 px-3 py-1 rounded border border-blue-100">
+                        <span class="font-bold mr-2">Agoda</span>
+                        <span>PKR 5,072</span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mt-2 md:mt-0 italic">*Prices vary by date</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Stay Here (USP) -->
+    <section class="py-16 bg-brand-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl font-bold text-brand-dark mb-4">Why Choose Hotel Crown Palace</h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded shadow-sm hover:shadow-md transition text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold transition duration-300">
+                        <i class="fas fa-map-marked-alt text-2xl text-brand-dark"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Prime F-7 Location</h3>
+                    <p class="text-gray-600">Steps away from Jinnah Super Market, Safa Gold Mall, and corporate offices. The ideal center point.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded shadow-sm hover:shadow-md transition text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold transition duration-300">
+                        <i class="fas fa-shield-alt text-2xl text-brand-dark"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Safe & Secure</h3>
+                    <p class="text-gray-600">24/7 front desk, secure on-site parking, and a family-friendly environment for total peace of mind.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded shadow-sm hover:shadow-md transition text-center group">
+                    <div class="w-16 h-16 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold transition duration-300">
+                        <i class="fas fa-wifi text-2xl text-brand-dark"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Modern Amenities</h3>
+                    <p class="text-gray-600">Free high-speed Wi-Fi, air-conditioned rooms, backup power, and daily housekeeping.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Suites -->
+    <section id="rooms" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="mb-4 md:mb-0">
+                    <span class="text-brand-gold font-bold tracking-widest text-xs uppercase">Accommodation</span>
+                    <h2 class="font-serif text-4xl font-bold text-brand-dark">Rooms & Suites</h2>
+                </div>
+                <a href="#contact" class="text-brand-dark font-bold hover:text-brand-gold transition border-b-2 border-brand-gold pb-1">View All Rates</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Room 1 -->
+                <div class="group rounded-lg overflow-hidden shadow-lg border border-gray-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Deluxe Room" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute bottom-0 left-0 bg-brand-gold text-brand-dark px-3 py-1 text-xs font-bold">BEST SELLER</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Deluxe King Room</h3>
+                        <p class="text-sm text-gray-600 mb-4">Spacious modern decor with city views, ideal for couples or business travelers.</p>
+                        <div class="flex gap-3 text-gray-500 text-sm mb-6">
+                            <span><i class="fas fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fas fa-snowflake mr-1"></i> AC</span>
+                            <span><i class="fas fa-tv mr-1"></i> TV</span>
+                        </div>
+                        <a href="#contact" class="block text-center bg-brand-dark text-white py-2 rounded hover:bg-brand-gold transition">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="group rounded-lg overflow-hidden shadow-lg border border-gray-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Executive Suite" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute bottom-0 left-0 bg-brand-dark text-white px-3 py-1 text-xs font-bold">KITCHENETTE</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Executive Suite</h3>
+                        <p class="text-sm text-gray-600 mb-4">Features a dedicated sitting area and kitchen facilities for long stays.</p>
+                        <div class="flex gap-3 text-gray-500 text-sm mb-6">
+                            <span><i class="fas fa-sink mr-1"></i> Kitchen</span>
+                            <span><i class="fas fa-couch mr-1"></i> Lounge</span>
+                            <span><i class="fas fa-user-friends mr-1"></i> 3 Pax</span>
+                        </div>
+                        <a href="#contact" class="block text-center bg-brand-dark text-white py-2 rounded hover:bg-brand-gold transition">Check Rates</a>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="group rounded-lg overflow-hidden shadow-lg border border-gray-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Twin Room" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold mb-2">Standard Twin</h3>
+                        <p class="text-sm text-gray-600 mb-4">Two separate single beds, perfect for colleagues or friends traveling together.</p>
+                        <div class="flex gap-3 text-gray-500 text-sm mb-6">
+                            <span><i class="fas fa-bed mr-1"></i> 2 Beds</span>
+                            <span><i class="fas fa-shower mr-1"></i> Ensuite</span>
+                            <span><i class="fas fa-coffee mr-1"></i> Service</span>
+                        </div>
+                        <a href="#contact" class="block text-center bg-brand-dark text-white py-2 rounded hover:bg-brand-gold transition">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Grid -->
+    <section id="amenities" class="py-16 bg-brand-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl font-bold mb-4">First-Class Amenities</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Everything you need for a comfortable and productive stay.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-wifi text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Free High-Speed Wi-Fi</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-utensils text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Restaurant & Breakfast</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-parking text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Free Secure Parking</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-swimming-pool text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Swimming Pool</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-wheelchair text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Accessible / Elevator</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-dumbbell text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Fitness Center</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-concierge-bell text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Room Service</span>
+                </div>
+                <div class="flex items-center space-x-3 p-4 bg-white/5 rounded border border-white/10 hover:border-brand-gold transition">
+                    <i class="fas fa-paw text-brand-gold text-xl w-8"></i>
+                    <span class="text-sm font-semibold">Pet Friendly</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews -->
+    <section id="reviews" class="py-16 bg-brand-light">
+        <div class="container mx-auto px-4">
+            <h2 class="font-serif text-3xl font-bold text-center text-brand-dark mb-12">Guest Experiences</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg relative">
+                    <div class="text-brand-gold text-4xl absolute top-4 left-4 opacity-30">“</div>
+                    <p class="text-gray-600 mb-6 italic pt-4">"Neat and clean, luxury rooms with a great view. The staff, especially <strong class="text-brand-dark">Zeeshan</strong>, was incredibly cooperative and made sure we had everything we needed."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-brand-dark rounded-full text-white flex items-center justify-center font-bold text-xs mr-3">A</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Ali K.</h4>
+                            <div class="text-brand-gold text-xs">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg relative">
+                    <div class="text-brand-gold text-4xl absolute top-4 left-4 opacity-30">“</div>
+                    <p class="text-gray-600 mb-6 italic pt-4">"Prime location near the malls. Safe and comfortable stay for families. <strong class="text-brand-dark">Saddam</strong> at the front desk was very respectful and helpful."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-brand-dark rounded-full text-white flex items-center justify-center font-bold text-xs mr-3">S</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Sara M.</h4>
+                            <div class="text-brand-gold text-xs">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg relative">
+                    <div class="text-brand-gold text-4xl absolute top-4 left-4 opacity-30">“</div>
+                    <p class="text-gray-600 mb-6 italic pt-4">"Great value in F-7. <strong class="text-brand-dark">Awais</strong> ensured our check-in was smooth. The secure parking is a huge plus in this busy area."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-brand-dark rounded-full text-white flex items-center justify-center font-bold text-xs mr-3">M</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Muhammad R.</h4>
+                            <div class="text-brand-gold text-xs">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="py-0 relative">
+        <div class="grid grid-cols-1 md:grid-cols-2">
+            <!-- Map -->
+            <div class="h-96 md:h-auto bg-gray-200">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.598516104764!2d73.05317131558504!3d33.72148488069724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf902a7b1c3d%3A0x7b5b5b5b5b5b5b5b!2sF-7%20Markaz%2C%20Islamabad!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="bg-brand-dark text-white p-12 flex flex-col justify-center" id="contact">
+                <h2 class="font-serif text-3xl font-bold mb-6">Contact Us</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-map-marker-alt text-brand-gold mt-1 mr-4 text-xl"></i>
+                        <div>
+                            <h3 class="font-bold text-brand-gold uppercase text-sm mb-1">Address</h3>
+                            <p class="text-gray-300">13-P Empire Center, Jinnah Super Market,<br>Markaz F-7, Islamabad, 44210, Pakistan</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <i class="fas fa-phone text-brand-gold mt-1 mr-4 text-xl"></i>
+                        <div>
+                            <h3 class="font-bold text-brand-gold uppercase text-sm mb-1">Phone</h3>
+                            <a href="tel:+923205261358" class="text-white hover:text-brand-gold text-xl font-bold transition">+92 320 5261358</a>
+                            <p class="text-sm text-gray-400 mt-1">Available 24/7 on WhatsApp</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-clock text-brand-gold mt-1 mr-4 text-xl"></i>
+                        <div>
+                            <h3 class="font-bold text-brand-gold uppercase text-sm mb-1">Timings</h3>
+                            <p class="text-gray-300">Check-in: 12:00 PM<br>Check-out: 12:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="https://wa.me/923205261358" target="_blank" class="bg-green-600 text-white px-6 py-3 rounded font-bold hover:bg-green-700 transition inline-flex items-center">
+                            <i class="fab fa-whatsapp text-xl mr-2"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <div class="md:col-span-1">
+                <h3 class="text-white font-serif font-bold text-xl mb-4">Crown Palace</h3>
+                <p class="text-sm">A symbol of hospitality in Islamabad's F-7 Markaz. Combining luxury with the warmth of home.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#home" class="hover:text-brand-gold">Home</a></li>
+                    <li><a href="#rooms" class="hover:text-brand-gold">Rooms</a></li>
+                    <li><a href="#amenities" class="hover:text-brand-gold">Amenities</a></li>
+                    <li><a href="#location" class="hover:text-brand-gold">Location</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Nearby</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>Safa Gold Mall (5 min)</li>
+                    <li>Faisal Mosque (10 min)</li>
+                    <li>Jinnah Super (Walking)</li>
+                    <li>Centaurus Mall (8 min)</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Follow Us</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-8 h-8 rounded bg-gray-800 flex items-center justify-center hover:bg-brand-gold hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 rounded bg-gray-800 flex items-center justify-center hover:bg-brand-gold hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 rounded bg-gray-800 flex items-center justify-center hover:bg-brand-gold hover:text-white transition"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 pt-8 border-t border-gray-800 text-center text-xs">
+            <p>&copy; 2024 Hotel Crown Palace. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Call Button -->
+    <div class="md:hidden fixed bottom-0 w-full z-50 flex shadow-top">
+        <a href="tel:+923205261358" class="flex-1 bg-white text-brand-dark font-bold py-4 text-center border-t border-gray-200">
+            <i class="fas fa-phone mr-2"></i> Call Now
+        </a>
+        <a href="#booking-bar" class="flex-1 bg-brand-gold text-brand-dark font-bold py-4 text-center">
+            Check Availability
+        </a>
+    </div>
+
+    <!-- JavaScript for Mobile Menu & Interactivity -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Set Default Dates
+        const today = new Date();
+        const tomorrow = new Date(today);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+
+        const dateInputs = document.querySelectorAll('.date-input');
+        if(dateInputs.length >= 2) {
+            dateInputs[0].valueAsDate = today;
+            dateInputs[1].valueAsDate = tomorrow;
+        }
+    </script>
+</body>
+</html>
